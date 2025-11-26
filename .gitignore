@@ -1,0 +1,14 @@
+# .gitignore
+# Ignore MATLAB generated files
+*.asv
+*.mat
+*.slxc
+
+# Ignore SPICE/Simulation raw output
+*.raw
+*.out
+*.log
+
+# Ignore Magic backups
+*.mag~
+*.gds
